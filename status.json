@@ -1,25 +1,5 @@
 {
  "claimed": {
-  "2026-11-11": {
-   "q-drink": 5,
-   "q-dessert": 5,
-   "out": 5,
-   "meal": 5,
-   "str-b": 40,
-   "dinner": 5,
-   "h-trash": 5
-  },
-  "2026-11-12": {
-   "out": 5,
-   "meal": 5,
-   "bike": 35,
-   "dinner": 5,
-   "guitar": 30,
-   "nosweet": 10,
-   "sleep": 5,
-   "q-drink": 5,
-   "q-dessert": 5
-  },
   "2026-11-13": {
    "out": 5,
    "meal": 5,
@@ -190,37 +170,6 @@
   }
  },
  "confirmed": {
-  "2026-11-12": {
-   "out": 5,
-   "meal": 5,
-   "dinner": 5,
-   "guitar": 30,
-   "nosweet": 10,
-   "sleep": 5,
-   "q-drink": 5,
-   "q-dessert": 5
-  },
-  "2026-11-29": {
-   "puzzle": 10,
-   "enot-7": 100,
-   "enot-8": 100,
-   "enot-9": 100,
-   "enot-10": 100
-  },
-  "2026-12-05": {
-   "bfast": 5,
-   "vit": 5,
-   "meal": 5,
-   "dinner": 5
-  },
-  "2026-12-06": {
-   "bfast": 5,
-   "lessons": 0,
-   "vit": 5,
-   "meal": 5,
-   "puzzle": 10,
-   "enot-p1": 100
-  },
   "2026-12-04": {
    "bfast": 5,
    "vit": 5,
@@ -230,6 +179,50 @@
    "eve": 15,
    "guitar": 30,
    "nosweet": 10
+  },
+  "2026-11-19": {
+   "out": 5,
+   "meal": 5,
+   "guitar": 30,
+   "wake": 20,
+   "bfast": 5,
+   "dinner": 5,
+   "nosweet": 10
+  },
+  "2026-11-13": {
+   "out": 5,
+   "meal": 5,
+   "guitar": 30,
+   "vit": 5,
+   "q-drink": 5,
+   "q-dessert": 5,
+   "enot-1": 100,
+   "enot-2": 100,
+   "enot-3": 100
+  },
+  "2026-11-16": {
+   "bfast": 5,
+   "guitar": 30,
+   "nosweet": 10,
+   "meal": 5,
+   "dinner": 5
+  },
+  "2026-11-24": {
+   "bfast": 5,
+   "meal": 5,
+   "dinner": 5,
+   "nosweet": 10,
+   "qx-home-food": 5
+  },
+  "2026-11-23": {
+   "bfast": 5,
+   "vit": 5,
+   "out": 5,
+   "meal": 5,
+   "dinner": 5,
+   "eve": 15,
+   "guitar": 30,
+   "enot-4": 100
   },
   "2026-11-17": {
    "bfast": 5,
@@ -248,16 +241,6 @@
    "dinner": 5,
    "nosweet": 10
   },
-  "2026-11-23": {
-   "bfast": 5,
-   "vit": 5,
-   "out": 5,
-   "meal": 5,
-   "dinner": 5,
-   "eve": 15,
-   "guitar": 30,
-   "enot-4": 100
-  },
   "2026-11-30": {
    "bfast": 5,
    "vit": 5,
@@ -266,12 +249,13 @@
    "dinner": 5,
    "nosweet": 10
   },
-  "2026-11-24": {
+  "2026-12-06": {
    "bfast": 5,
+   "lessons": 0,
+   "vit": 5,
    "meal": 5,
-   "dinner": 5,
-   "nosweet": 10,
-   "qx-home-food": 5
+   "puzzle": 10,
+   "enot-p1": 100
   },
   "2026-11-18": {
    "bfast": 5,
@@ -281,22 +265,11 @@
    "read": 20,
    "nosweet": 10
   },
-  "2026-12-01": {
+  "2026-11-14": {
+   "qx-soup": 5,
+   "qx-protein-every-meal": 5,
    "bfast": 5,
-   "out": 5,
-   "meal": 5,
-   "lessons": 0,
-   "dinner": 5,
-   "guitar": 30,
-   "nosweet": 10
-  },
-  "2026-12-03": {
-   "bfast": 5,
-   "out": 5,
-   "meal": 5,
-   "lessons": 0,
-   "dinner": 5,
-   "guitar": 30
+   "meal": 5
   },
   "2026-11-26": {
    "bfast": 5,
@@ -307,16 +280,39 @@
    "enot-5": 100,
    "enot-6": 100
   },
-  "2026-11-13": {
+  "2026-12-03": {
+   "bfast": 5,
    "out": 5,
    "meal": 5,
+   "lessons": 0,
+   "dinner": 5,
+   "guitar": 30
+  },
+  "2026-11-27": {
+   "bfast": 5,
+   "meal": 5,
+   "dinner": 5,
    "guitar": 30,
-   "vit": 5,
+   "qx-tea-no-sugar": 5
+  },
+  "2026-11-11": {
    "q-drink": 5,
    "q-dessert": 5,
-   "enot-1": 100,
-   "enot-2": 100,
-   "enot-3": 100
+   "out": 5,
+   "meal": 5,
+   "str-b": 40,
+   "dinner": 5,
+   "nosweet": 10
+  },
+  "2026-11-12": {
+   "guitar": 30,
+   "meal": 5,
+   "dinner": 5,
+   "nosweet": 10,
+   "sleep": 5,
+   "out": 5,
+   "q-drink": 5,
+   "q-dessert": 5
   },
   "2026-12-02": {
    "bfast": 5,
@@ -328,66 +324,51 @@
    "guitar": 30,
    "nosweet": 10
   },
-  "2026-11-27": {
-   "bfast": 5,
-   "meal": 5,
-   "dinner": 5,
-   "guitar": 30,
-   "qx-tea-no-sugar": 5
+  "2026-11-29": {
+   "puzzle": 10,
+   "enot-7": 100,
+   "enot-8": 100,
+   "enot-9": 100,
+   "enot-10": 100
   },
-  "2026-11-16": {
+  "2026-12-05": {
    "bfast": 5,
-   "guitar": 30,
-   "nosweet": 10,
+   "vit": 5,
    "meal": 5,
    "dinner": 5
   },
-  "2026-11-11": {
-   "q-drink": 5,
-   "q-dessert": 5,
-   "out": 5,
-   "meal": 5,
-   "str-b": 40,
-   "dinner": 5
-  },
-  "2026-11-19": {
-   "out": 5,
-   "meal": 5,
-   "guitar": 30,
-   "wake": 20,
+  "2026-12-01": {
    "bfast": 5,
+   "out": 5,
+   "meal": 5,
+   "lessons": 0,
    "dinner": 5,
+   "guitar": 30,
    "nosweet": 10
-  },
-  "2026-11-14": {
-   "qx-soup": 5,
-   "qx-protein-every-meal": 5,
-   "bfast": 5,
-   "meal": 5
   }
  },
  "status": {
-  "2026-11-12": "ok",
-  "2026-11-29": "ok",
-  "2026-12-05": "ok",
-  "2026-12-06": "ok",
   "2026-12-04": "ok",
+  "2026-11-19": "ok",
+  "2026-11-13": "ok",
+  "2026-11-16": "ok",
+  "2026-11-24": "ok",
+  "2026-11-23": "ok",
   "2026-11-17": "ok",
   "2026-11-25": "ok",
-  "2026-11-23": "ok",
   "2026-11-30": "ok",
-  "2026-11-24": "ok",
+  "2026-12-06": "ok",
   "2026-11-18": "ok",
-  "2026-12-01": "ok",
-  "2026-12-03": "ok",
+  "2026-11-14": "ok",
   "2026-11-26": "ok",
-  "2026-11-13": "ok",
-  "2026-12-02": "ok",
+  "2026-12-03": "ok",
   "2026-11-27": "ok",
-  "2026-11-16": "ok",
   "2026-11-11": "ok",
-  "2026-11-19": "ok",
-  "2026-11-14": "ok"
+  "2026-11-12": "ok",
+  "2026-12-02": "ok",
+  "2026-11-29": "ok",
+  "2026-12-05": "ok",
+  "2026-12-01": "ok"
  },
  "paid": {
   "2026-11-09": {
@@ -544,34 +525,6 @@
   "2026-12-06": 1796561612051
  },
  "items": {
-  "2026-11-12": {
-   "out": "ok",
-   "meal": "ok",
-   "bike": "no",
-   "dinner": "ok",
-   "guitar": "ok",
-   "nosweet": "ok",
-   "sleep": "ok",
-   "q-drink": "ok",
-   "q-dessert": "ok"
-  },
-  "2026-11-29": {
-   "puzzle": "ok"
-  },
-  "2026-12-05": {
-   "bfast": "ok",
-   "vit": "ok",
-   "meal": "ok",
-   "dinner": "ok",
-   "nosweet": "no"
-  },
-  "2026-12-06": {
-   "bfast": "ok",
-   "lessons": "ok",
-   "vit": "ok",
-   "meal": "ok",
-   "puzzle": "ok"
-  },
   "2026-12-04": {
    "wake": "no",
    "bfast": "ok",
@@ -583,6 +536,50 @@
    "eve": "ok",
    "guitar": "ok",
    "nosweet": "ok"
+  },
+  "2026-11-19": {
+   "out": "ok",
+   "meal": "ok",
+   "guitar": "ok",
+   "wake": "ok",
+   "bfast": "ok",
+   "dinner": "ok",
+   "nosweet": "ok"
+  },
+  "2026-11-13": {
+   "out": "ok",
+   "meal": "ok",
+   "guitar": "ok",
+   "vit": "ok",
+   "q-drink": "ok",
+   "q-dessert": "ok"
+  },
+  "2026-11-16": {
+   "wake": "no",
+   "bfast": "ok",
+   "guitar": "ok",
+   "feet": "no",
+   "nosweet": "ok",
+   "meal": "ok",
+   "dinner": "ok"
+  },
+  "2026-11-24": {
+   "bfast": "ok",
+   "wake": "no",
+   "meal": "ok",
+   "dinner": "ok",
+   "nosweet": "ok",
+   "qx-home-food": "ok"
+  },
+  "2026-11-23": {
+   "bfast": "ok",
+   "vit": "ok",
+   "out": "ok",
+   "meal": "ok",
+   "dinner": "ok",
+   "eve": "ok",
+   "guitar": "ok",
+   "nosweet": "no"
   },
   "2026-11-17": {
    "bfast": "ok",
@@ -603,16 +600,6 @@
    "dinner": "ok",
    "nosweet": "ok"
   },
-  "2026-11-23": {
-   "bfast": "ok",
-   "vit": "ok",
-   "out": "ok",
-   "meal": "ok",
-   "dinner": "ok",
-   "eve": "ok",
-   "guitar": "ok",
-   "nosweet": "no"
-  },
   "2026-11-30": {
    "bfast": "ok",
    "wake": "no",
@@ -623,13 +610,12 @@
    "guitar": "no",
    "nosweet": "ok"
   },
-  "2026-11-24": {
+  "2026-12-06": {
    "bfast": "ok",
-   "wake": "no",
+   "lessons": "ok",
+   "vit": "ok",
    "meal": "ok",
-   "dinner": "ok",
-   "nosweet": "ok",
-   "qx-home-food": "ok"
+   "puzzle": "ok"
   },
   "2026-11-18": {
    "wake": "no",
@@ -641,16 +627,20 @@
    "guitar": "no",
    "nosweet": "ok"
   },
-  "2026-12-01": {
+  "2026-11-14": {
+   "qx-soup": "ok",
+   "qx-protein-every-meal": "ok",
+   "bfast": "ok",
+   "meal": "ok"
+  },
+  "2026-11-26": {
    "wake": "no",
    "bfast": "ok",
-   "vit": "no",
-   "out": "ok",
    "meal": "ok",
-   "lessons": "ok",
-   "dinner": "ok",
-   "guitar": "ok",
-   "nosweet": "ok"
+   "dinner": "no",
+   "nosweet": "ok",
+   "qx-no-juice": "ok",
+   "guitar": "ok"
   },
   "2026-12-03": {
    "bfast": "ok",
@@ -662,20 +652,30 @@
    "guitar": "ok",
    "nosweet": "no"
   },
-  "2026-11-26": {
-   "wake": "no",
+  "2026-11-27": {
    "bfast": "ok",
    "meal": "ok",
-   "dinner": "no",
-   "nosweet": "ok",
-   "qx-no-juice": "ok",
-   "guitar": "ok"
+   "dinner": "ok",
+   "guitar": "ok",
+   "nosweet": "no",
+   "qx-tea-no-sugar": "ok"
   },
-  "2026-11-13": {
+  "2026-11-11": {
+   "q-drink": "ok",
+   "q-dessert": "ok",
    "out": "ok",
    "meal": "ok",
+   "str-b": "ok",
+   "dinner": "ok",
+   "nosweet": "ok"
+  },
+  "2026-11-12": {
    "guitar": "ok",
-   "vit": "ok",
+   "meal": "ok",
+   "dinner": "ok",
+   "nosweet": "ok",
+   "sleep": "ok",
+   "out": "ok",
    "q-drink": "ok",
    "q-dessert": "ok"
   },
@@ -691,49 +691,29 @@
    "guitar": "ok",
    "nosweet": "ok"
   },
-  "2026-11-27": {
+  "2026-11-29": {
+   "puzzle": "ok"
+  },
+  "2026-12-05": {
    "bfast": "ok",
+   "vit": "ok",
    "meal": "ok",
    "dinner": "ok",
-   "guitar": "ok",
-   "nosweet": "no",
-   "qx-tea-no-sugar": "ok"
+   "nosweet": "no"
   },
-  "2026-11-16": {
+  "2026-12-01": {
    "wake": "no",
    "bfast": "ok",
-   "guitar": "ok",
-   "feet": "no",
-   "nosweet": "ok",
-   "meal": "ok",
-   "dinner": "ok"
-  },
-  "2026-11-11": {
-   "q-drink": "ok",
-   "q-dessert": "ok",
+   "vit": "no",
    "out": "ok",
    "meal": "ok",
-   "str-b": "ok",
+   "lessons": "ok",
    "dinner": "ok",
-   "h-trash": "no"
-  },
-  "2026-11-19": {
-   "out": "ok",
-   "meal": "ok",
    "guitar": "ok",
-   "wake": "ok",
-   "bfast": "ok",
-   "dinner": "ok",
    "nosweet": "ok"
-  },
-  "2026-11-14": {
-   "qx-soup": "ok",
-   "qx-protein-every-meal": "ok",
-   "bfast": "ok",
-   "meal": "ok"
   }
  },
- "updated": "2026-12-08T20:36",
+ "updated": "2026-12-18T16:51",
  "applied": [
   "amwc5whc4z9k",
   "amwc67m35xzt",
